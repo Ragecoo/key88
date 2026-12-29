@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">key88</title>
+  <rect width="512" height="512" rx="112" fill="#000"/>
+  <g fill="#fff">
+    <path d="M100 88H156V262A22 22 0 0 0 178 284H188V402A22 22 0 0 1 166 424H100A24 24 0 0 1 76 400V112A24 24 0 0 1 100 88Z"/>
+    <path d="M222 88H290V262A22 22 0 0 0 312 284V402A22 22 0 0 1 290 424H222A22 22 0 0 1 200 402V284A22 22 0 0 0 222 262Z"/>
+    <path d="M356 88H412A24 24 0 0 1 436 112V400A24 24 0 0 1 412 424H346A22 22 0 0 1 324 402V284H334A22 22 0 0 0 356 262Z"/>
+  </g>
+</svg>
